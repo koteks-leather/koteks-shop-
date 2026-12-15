@@ -342,8 +342,8 @@ window.PRODUCTS=[
     ]
    }
   ],
-  "oldPrice": 599.95,
-  "price": 299.98,
+  "oldPrice": 749.95,
+  "price": 374.98,
   "discount": 50,
   "promo": "Ponuda mjeseca"
  },
@@ -514,8 +514,8 @@ window.PRODUCTS=[
     "sizes": ["50", "52", "54", "56", "58", "60"]
    }
   ],
-  "price": 299.98,
-  "oldPrice": 599.95,
+  "price": 374.98,
+  "oldPrice": 749.95,
   "discount": 50,
   "promo": "Ponuda mjeseca"
  },
