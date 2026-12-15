@@ -6,6 +6,9 @@ window.CONFIG={
   messenger:"",  // ime Facebook stranice, npr. "koteksleather"
   email:"",      // npr. "narudzbe@koteks.ba"
   currency:"KM",
+  supportPhone:"+387603252424",   // broj za poziv (podrška)
+  supportPhoneText:"060 325 2424",
+  deliveryDays:"3-4 dana",
   launchDiscount:10,   // dodatni popust povodom otvaranja web shopa (%); 0 = isključeno
   sizesWomen:["XS","S","M","L","XL","XXL"],
   sizesMen:["M","L","XL","XXL","3XL"]
