@@ -1,0 +1,544 @@
+window.CONFIG={
+  shopName:"KOTEKS Leather",
+  whatsapp:"387603252424",   // npr. "38760123456" (bez + i razmaka)
+  instagram:"koteksleather",  // korisničko ime, npr. "koteksleather"
+  tiktok:"koteks.leather",
+  messenger:"",  // ime Facebook stranice, npr. "koteksleather"
+  email:"",      // npr. "narudzbe@koteks.ba"
+  currency:"KM",
+  launchDiscount:10,   // dodatni popust povodom otvaranja web shopa (%); 0 = isključeno
+  sizesWomen:["XS","S","M","L","XL","XXL"],
+  sizesMen:["M","L","XL","XXL","3XL"]
+};
+window.PRODUCTS=[
+ {
+  "id": "z01",
+  "cat": "zene",
+  "name": "Jakna Kocka",
+  "sub": "Model 01",
+  "desc": "Ženska kožna jakna s pojasom, strukturiranog kroja. Dostupna u braon i crnoj boji.",
+  "variants": [
+   {
+    "color": "Braon",
+    "images": [
+     "img/z01-0-0.jpg",
+     "img/z01-0-1.jpg",
+     "img/z01-0-2.jpg",
+     "img/z01-0-3.jpg",
+     "img/z01-0-4.jpg"
+    ],
+    "sizes": [
+     "38",
+     "40",
+     "42",
+     "44",
+     "46"
+    ]
+   },
+   {
+    "color": "Crna",
+    "images": [
+     "img/z01-1-0.jpg",
+     "img/z01-1-1.jpg",
+     "img/z01-1-2.jpg",
+     "img/z01-1-3.jpg"
+    ],
+    "sizes": [
+     "42"
+    ],
+    "note": "Posljednji model"
+   }
+  ],
+  "price": 419.97,
+  "oldPrice": 599.95,
+  "discount": 30
+ },
+ {
+  "id": "z02",
+  "cat": "zene",
+  "name": "Mantil s krznenim ovratnikom",
+  "sub": "Model 02",
+  "desc": "Elegantan ženski kožni mantil s pojasom i krznenim ovratnikom. Dostupan s sivim ili smeđim krznom.",
+  "variants": [
+   {
+    "color": "Sivo krzno",
+    "images": [
+     "img/z02-0-0.jpg",
+     "img/z02-0-1.jpg",
+     "img/z02-0-2.jpg",
+     "img/z02-0-3.jpg"
+    ],
+    "sizes": [
+     "38",
+     "40",
+     "42",
+     "44",
+     "46",
+     "48"
+    ]
+   },
+   {
+    "color": "Smeđe krzno",
+    "images": [
+     "img/z02-1-0.jpg",
+     "img/z02-1-1.jpg",
+     "img/z02-1-2.jpg",
+     "img/z02-1-3.jpg"
+    ],
+    "sizes": [
+     "40",
+     "42",
+     "46",
+     "48"
+    ],
+    "note": "Posljednji komadi"
+   }
+  ],
+  "price": 399.96,
+  "oldPrice": 499.95,
+  "discount": 20
+ },
+ {
+  "id": "z03",
+  "cat": "zene",
+  "name": "Dugi crni mantil s krznom",
+  "sub": "Model 03",
+  "desc": "Dugi crni ženski mantil s krznenom završnicom. Za hladne dane i svečane prilike.",
+  "variants": [
+   {
+    "color": "Crna",
+    "images": [
+     "img/z03-0-0.jpg",
+     "img/z03-0-1.jpg",
+     "img/z03-0-2.jpg",
+     "img/z03-0-3.jpg"
+    ],
+    "sizes": [
+     "44",
+     "46"
+    ],
+    "note": "Posljednji komadi"
+   }
+  ],
+  "price": 449.97,
+  "oldPrice": 749.95,
+  "discount": 40,
+  "promo": "Ekskluzivno sniženje"
+ },
+ {
+  "id": "z04",
+  "cat": "zene",
+  "name": "Strukturirani kratki mantil",
+  "sub": "Model 04",
+  "desc": "Kraći crni kožni mantil čistih linija, naglašenog kroja.",
+  "variants": [
+   {
+    "color": "Crna",
+    "images": [
+     "img/z04-0-0.jpg",
+     "img/z04-0-1.jpg",
+     "img/z04-0-2.jpg",
+     "img/z04-0-3.jpg"
+    ],
+    "sizes": ["38", "40", "42", "44", "46", "48"]
+   }
+  ],
+  "price": 319.96,
+  "oldPrice": 399.95,
+  "discount": 20
+ },
+ {
+  "id": "z05",
+  "cat": "zene",
+  "name": "Montonska jakna s krznom",
+  "sub": "Model 05",
+  "desc": "Topla ženska jakna s krznom unutra i oko ovratnika.",
+  "variants": [
+   {
+    "color": "Crna",
+    "images": [
+     "img/z05-0-0.jpg",
+     "img/z05-0-1.jpg",
+     "img/z05-0-2.jpg",
+     "img/z05-0-3.jpg"
+    ],
+    "sizes": [
+     "36",
+     "42"
+    ],
+    "note": "Posljednji komadi"
+   }
+  ],
+  "price": 299.97,
+  "oldPrice": 499.95,
+  "discount": 40,
+  "promo": "Ekskluzivno sniženje"
+ },
+ {
+  "id": "z06",
+  "cat": "zene",
+  "name": "Prošivena jakna",
+  "sub": "Model 06",
+  "desc": "Moderna prošivena kožna jakna, dostupna u više boja.",
+  "variants": [
+   {
+    "color": "Crna",
+    "images": [
+     "img/z06-2-0.jpg",
+     "img/z06-2-1.jpg",
+     "img/z06-2-2.jpg",
+     "img/z06-2-3.jpg"
+    ],
+    "sizes": [
+     "36",
+     "40",
+     "42",
+     "44"
+    ]
+   },
+   {
+    "color": "Crvena",
+    "images": [
+     "img/z06-3-0.jpg",
+     "img/z06-3-1.jpg",
+     "img/z06-3-2.jpg"
+    ],
+    "sizes": [
+     "36",
+     "38",
+     "40",
+     "42"
+    ]
+   },
+   {
+    "color": "Braon",
+    "images": [
+     "img/z06-0-0.jpg",
+     "img/z06-0-1.jpg",
+     "img/z06-0-2.jpg",
+     "img/z06-0-3.jpg"
+    ],
+    "sizes": [
+     "42",
+     "44"
+    ]
+   }
+  ],
+  "price": 269.96,
+  "oldPrice": 299.95,
+  "discount": 10
+ },
+ {
+  "id": "z08",
+  "cat": "zene",
+  "name": "Suknja Snala",
+  "sub": "Model 08",
+  "desc": "Uska kožna suknja sa mašnom, boja konjak.",
+  "variants": [
+   {
+    "color": "Konjak",
+    "images": [
+     "img/z08-0-0.jpg",
+     "img/z08-0-1.jpg",
+     "img/z08-0-2.jpg",
+     "img/z08-0-3.jpg"
+    ],
+    "sizes": ["38", "46"]
+   }
+  ],
+  "price": 249.95
+ },
+ {
+  "id": "z09",
+  "cat": "zene",
+  "name": "Suknja Almy",
+  "sub": "Model 09",
+  "desc": "Zvonasta kožna midi suknja visokog struka. Dostupna u crnoj i konjak boji.",
+  "variants": [
+   {
+    "color": "Crna",
+    "images": [
+     "img/z09-0-0.jpg",
+     "img/z09-0-1.jpg",
+     "img/z09-0-2.jpg"
+    ],
+    "sizes": [
+     "40",
+     "42",
+     "44"
+    ],
+    "note": "Fotografije u ovoj boji uskoro"
+   },
+   {
+    "color": "Konjak",
+    "images": [
+     "img/z09-0-0.jpg",
+     "img/z09-0-1.jpg",
+     "img/z09-0-2.jpg"
+    ],
+    "sizes": [
+     "40",
+     "44"
+    ],
+    "note": "Fotografije u ovoj boji uskoro"
+   }
+  ],
+  "price": 319.96,
+  "oldPrice": 399.95,
+  "discount": 20
+ },
+ {
+  "id": "z10",
+  "cat": "zene",
+  "name": "JLO komplet",
+  "sub": "Model 10",
+  "desc": "Kožni komplet od jakne i suknje. Dostupan u svim veličinama od 38 do 48.",
+  "variants": [
+   {
+    "color": "Standard",
+    "images": [
+     "img/z10-0-0.jpg",
+     "img/z10-0-1.jpg",
+     "img/z10-0-2.jpg",
+     "img/z10-0-3.jpg"
+    ],
+    "sizes": [
+     "38",
+     "40",
+     "42",
+     "44",
+     "46",
+     "48"
+    ]
+   }
+  ],
+  "price": 439.96,
+  "oldPrice": 549.95,
+  "discount": 20
+ },
+ {
+  "id": "z11",
+  "cat": "zene",
+  "name": "Oversize biker jakna",
+  "sub": "Model 11 · Ženski",
+  "desc": "Ženska oversize biker jakna šireg kroja, crna kožna. Dostupna u parnim veličinama od 38 do 44.",
+  "variants": [
+   {
+    "color": "Crna",
+    "images": [
+     "img/z11-0-0.jpg",
+     "img/z11-0-1.jpg",
+     "img/z11-0-2.jpg",
+     "img/z11-0-3.jpg"
+    ],
+    "sizes": [
+     "38",
+     "40",
+     "42",
+     "44"
+    ]
+   }
+  ],
+  "oldPrice": 599.95,
+  "price": 299.98,
+  "discount": 50,
+  "promo": "Ponuda mjeseca"
+ },
+ {
+  "id": "z12",
+  "cat": "zene",
+  "name": "Suknja Zana",
+  "sub": "Model 12",
+  "desc": "Kožna suknja Zana, dostupna u tri boje: konjak, tamno zelena i siva.",
+  "variants": [
+   {
+    "color": "Konjak",
+    "images": [
+     "img/z12-0-0.jpg",
+     "img/z12-0-1.jpg"
+    ],
+    "sizes": ["38", "40", "42", "44"]
+   },
+   {
+    "color": "Tamno zelena",
+    "images": [
+     "img/z12-1-0.jpg",
+     "img/z12-1-1.jpg"
+    ],
+    "sizes": ["38", "40"],
+    "note": "Posljednji komadi"
+   },
+   {
+    "color": "Siva",
+    "images": [
+     "img/z12-2-0.jpg",
+     "img/z12-2-1.jpg"
+    ],
+    "sizes": ["38", "40", "42", "44"]
+   }
+  ],
+  "price": 249.95,
+  "promo": "Bestseller"
+ },
+ {
+  "id": "z13",
+  "cat": "zene",
+  "name": "Klasik mantil dugi",
+  "sub": "Model 13",
+  "desc": "Klasičan dugi crni kožni mantil sa dugmadima, izdužene linije.",
+  "variants": [
+   {
+    "color": "Crna",
+    "images": [
+     "img/z13-0-0.jpg",
+     "img/z13-0-1.jpg",
+     "img/z13-0-2.jpg",
+     "img/z13-0-3.jpg"
+    ],
+    "sizes": ["38", "40", "42", "44"]
+   }
+  ],
+  "price": 479.96,
+  "oldPrice": 599.95,
+  "discount": 20
+ },
+ {
+  "id": "z14",
+  "cat": "zene",
+  "name": "Jakna Lana",
+  "sub": "Model 14",
+  "desc": "Ženska kožna biker jakna šireg kroja u taupe boji, s kopčom na struku i velikim džepom.",
+  "variants": [
+   {
+    "color": "Taupe",
+    "images": [
+     "img/z14-0-0.jpg",
+     "img/z14-0-1.jpg",
+     "img/z14-0-2.jpg",
+     "img/z14-0-3.jpg",
+     "img/z14-0-4.jpg"
+    ],
+    "sizes": [
+     "40",
+     "42",
+     "44"
+    ],
+    "note": "Posljednji komadi"
+   }
+  ],
+  "price": 299.97,
+  "oldPrice": 499.95,
+  "discount": 40
+ },
+ {
+  "id": "m02",
+  "cat": "muskarci",
+  "name": "Borg jakna",
+  "sub": "Model 12",
+  "desc": "Klasična crna muška kožna jakna s uskim ovratnikom.",
+  "variants": [
+   {
+    "color": "Crna",
+    "images": [
+     "img/m02-0-0.jpg",
+     "img/m02-0-1.jpg",
+     "img/m02-0-2.jpg",
+     "img/m02-0-3.jpg"
+    ],
+    "sizes": ["46", "48", "50", "52", "54", "56", "58", "60"]
+   }
+  ],
+  "price": 212.46,
+  "oldPrice": 249.95,
+  "discount": 15
+ },
+ {
+  "id": "m05",
+  "cat": "muskarci",
+  "name": "Muška bunda",
+  "sub": "Model 15",
+  "desc": "Topla muška bunda s prošivenim dijelovima.",
+  "variants": [
+   {
+    "color": "Konjak",
+    "images": [
+     "img/m05-0-0.jpg",
+     "img/m05-0-1.jpg",
+     "img/m05-0-2.jpg",
+     "img/m05-0-3.jpg"
+    ],
+    "sizes": ["50", "52", "54", "56", "58"]
+   }
+  ],
+  "price": 303.96,
+  "oldPrice": 379.95,
+  "discount": 20
+ },
+ {
+  "id": "m07",
+  "cat": "muskarci",
+  "name": "Oversize Mesi jakna",
+  "sub": "Model 17",
+  "desc": "Crna kožna oversize jakna.",
+  "variants": [
+   {
+    "color": "Crna",
+    "images": [
+     "img/m07-0-0.jpg",
+     "img/m07-0-1.jpg",
+     "img/m07-0-2.jpg",
+     "img/m07-0-3.jpg"
+    ],
+    "sizes": ["50", "52", "54", "56", "58", "60"]
+   }
+  ],
+  "price": 345.95
+ },
+ {
+  "id": "m08",
+  "cat": "muskarci",
+  "name": "Oversize biker jakna",
+  "sub": "Model 18 · Muški",
+  "desc": "Muška oversize biker jakna šireg kroja, crna kožna. Dostupna u svim redovnim konfekcijskim veličinama od 50 do 60.",
+  "variants": [
+   {
+    "color": "Crna",
+    "images": [
+     "img/m08-0-0.jpg",
+     "img/m08-0-1.jpg",
+     "img/m08-0-2.jpg"
+    ],
+    "sizes": ["50", "52", "54", "56", "58", "60"]
+   }
+  ],
+  "price": 299.98,
+  "oldPrice": 599.95,
+  "discount": 50,
+  "promo": "Ponuda mjeseca"
+ },
+ {
+  "id": "m09",
+  "cat": "muskarci",
+  "name": "Dvostrani bomber",
+  "sub": "Model 19",
+  "desc": "Muški bomber s dva lica: jedna strana kožna, druga tekstilna. Nosi se na obje strane.",
+  "variants": [
+   {
+    "color": "Crna",
+    "images": [
+     "img/m09-0-0.jpg",
+     "img/m09-0-1.jpg",
+     "img/m09-0-2.jpg",
+     "img/m09-0-3.jpg",
+     "img/m09-0-4.jpg",
+     "img/m09-0-5.jpg",
+     "img/m09-0-6.jpg",
+     "img/m09-0-7.jpg",
+     "img/m09-0-8.jpg"
+    ],
+    "sizes": ["50", "52", "54", "56", "58", "60"]
+   }
+  ],
+  "price": 259.95
+ }
+];
