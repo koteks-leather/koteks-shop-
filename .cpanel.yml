@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/koteksba/shop.koteks.ba/
+    - /bin/cp -R index.html products.js logo.png logo-wide.jpg hero.mp4 poster.jpg img $DEPLOYPATH
