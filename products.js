@@ -543,5 +543,92 @@ window.PRODUCTS=[
    }
   ],
   "price": 259.95
+ },
+ {
+  "id": "m10",
+  "cat": "muskarci",
+  "name": "Jakna Dario",
+  "sub": "Model 20",
+  "desc": "Muška kožna jakna u bordo nijansi s efektom izlomljene kože, visokim ovratnikom i džepovima na grudima.",
+  "variants": [
+   {
+    "color": "Bordo",
+    "images": ["img/m10-0-0.jpg"],
+    "sizes": ["50", "52", "54", "56", "58"]
+   }
+  ],
+  "price": 179.96,
+  "oldPrice": 199.95,
+  "discount": 10
+ },
+ {
+  "id": "m11",
+  "cat": "muskarci",
+  "name": "Jakna Gari",
+  "sub": "Model 21",
+  "desc": "Siva muška kožna jakna s uzdignutim ovratnikom, naramenicama i patent džepovima.",
+  "variants": [
+   {
+    "color": "Siva",
+    "images": ["img/m11-0-0.jpg"],
+    "sizes": ["50", "52", "54", "56", "58"]
+   }
+  ],
+  "price": 299.95
+ },
+ {
+  "id": "m12",
+  "cat": "muskarci",
+  "name": "Jakna Kaleb",
+  "sub": "Model 22",
+  "desc": "Muška kožna jakna ravnog kroja s uzdignutim ovratnikom i dva džepa na grudima.",
+  "variants": [
+   {
+    "color": "Braon",
+    "images": ["img/m12-0-0.jpg"],
+    "sizes": ["50", "52", "54", "56", "58"]
+   },
+   {
+    "color": "Plava",
+    "images": ["img/m12-1-0.jpg"],
+    "sizes": ["50", "52", "54", "56", "58"],
+    "note": "Boja prikazana na slici je ilustracija. Plava boja je dostupna."
+   }
+  ],
+  "price": 299.95
+ },
+ {
+  "id": "z15",
+  "cat": "zene",
+  "name": "Sako Ivana",
+  "sub": "Model 28",
+  "desc": "Ženski kožni sako u bež boji, tri dugmeta i džepovi s preklopom.",
+  "variants": [
+   {
+    "color": "Bež",
+    "images": ["img/z15-0-0.jpg"],
+    "sizes": ["38", "40", "42", "44", "46"]
+   }
+  ],
+  "price": 269.96,
+  "oldPrice": 299.95,
+  "discount": 10
+ },
+ {
+  "id": "z16",
+  "cat": "zene",
+  "name": "Jakna Merlot",
+  "sub": "Model 29",
+  "desc": "Ženska kožna jakna u bordo boji s visokim ovratnikom i patent zatvaračem.",
+  "variants": [
+   {
+    "color": "Bordo",
+    "images": ["img/z16-0-0.jpg"],
+    "sizes": ["38", "40", "42", "44", "46"]
+   }
+  ],
+  "price": 269.96,
+  "oldPrice": 299.95,
+  "discount": 10
  }
 ];
