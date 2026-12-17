@@ -547,7 +547,7 @@ window.PRODUCTS=[
  {
   "id": "m10",
   "cat": "muskarci",
-  "name": "Jakna Dario",
+  "name": "Jakna Rustik",
   "sub": "Model 20",
   "desc": "Muška kožna jakna u bordo nijansi s efektom izlomljene kože, visokim ovratnikom i džepovima na grudima.",
   "variants": [
@@ -581,18 +581,12 @@ window.PRODUCTS=[
   "cat": "muskarci",
   "name": "Jakna Kaleb",
   "sub": "Model 22",
-  "desc": "Muška kožna jakna ravnog kroja s uzdignutim ovratnikom i dva džepa na grudima.",
+  "desc": "Muška kožna jakna ravnog kroja s uzdignutim ovratnikom i dva džepa na grudima. Dostupna i u plavoj boji.",
   "variants": [
    {
     "color": "Braon",
     "images": ["img/m12-0-0.jpg"],
     "sizes": ["50", "52", "54", "56", "58"]
-   },
-   {
-    "color": "Plava",
-    "images": ["img/m12-1-0.jpg"],
-    "sizes": ["50", "52", "54", "56", "58"],
-    "note": "Boja prikazana na slici je ilustracija. Plava boja je dostupna."
    }
   ],
   "price": 299.95
@@ -600,7 +594,7 @@ window.PRODUCTS=[
  {
   "id": "z15",
   "cat": "zene",
-  "name": "Sako Ivana",
+  "name": "Sako Amna",
   "sub": "Model 28",
   "desc": "Ženski kožni sako u bež boji, tri dugmeta i džepovi s preklopom.",
   "variants": [
@@ -619,7 +613,7 @@ window.PRODUCTS=[
   "cat": "zene",
   "name": "Jakna Merlot",
   "sub": "Model 29",
-  "desc": "Ženska kožna jakna u bordo boji s visokim ovratnikom i patent zatvaračem.",
+  "desc": "Ženska kožna jakna u bordo boji s visokim ovratnikom i patent zatvaračem. Dostupna i u braon boji.",
   "variants": [
    {
     "color": "Bordo",
