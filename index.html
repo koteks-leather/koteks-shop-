@@ -37,6 +37,7 @@ footer{max-width:1200px;margin:60px auto 0;padding:30px 16px 50px;border-top:1px
 .main{aspect-ratio:3/4;background:var(--bg2);border-radius:4px;overflow:hidden}.main img{width:100%;height:100%;object-fit:cover;object-position:top}
 .th{display:flex;gap:8px;margin-top:8px}.th img{width:64px;height:84px;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:3px;cursor:pointer;opacity:.6}.th img.on{opacity:1;border-color:var(--gold)}
 .info h2{font-size:38px;line-height:1.1}.info .pr{color:var(--gold);font-size:20px;margin:8px 0 14px}
+.mt{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0 12px}.mt th,.mt td{border:1px solid var(--line);padding:6px 8px;text-align:center}.mt td:first-child,.mt th:first-child{text-align:left}.mt td:first-child{color:var(--mute)}.mt th{color:var(--gold);font-weight:500}.mtt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:10px 0 0}details.ch{margin:16px 0 4px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0}details.ch summary{cursor:pointer;color:var(--gold);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
 .lbl{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:16px 0 8px}
 .opts{display:flex;flex-wrap:wrap;gap:8px}.opt{background:none;color:var(--ink);border:1px solid var(--line);padding:8px 14px;border-radius:3px;min-width:48px}.opt.on{border-color:var(--gold);color:var(--gold)}
 .btn{width:100%;margin-top:22px;background:var(--btn);color:var(--btnink);border:0;padding:15px;letter-spacing:.14em;text-transform:uppercase;font-size:13px;font-weight:500;border-radius:3px}
@@ -193,11 +194,13 @@ function dock(){const d=$('#dock');if(d)d.innerHTML=chatBtns('Pozdrav, imam pita
 let cur,sel;
 function openP(id){cur=P.find(p=>p.id===id);sel={v:0,i:0,size:null};drawP();$('#ov').classList.add('show');document.body.style.overflow='hidden'}
 function closeP(){$('#ov').classList.remove('show');document.body.style.overflow=''}
+function chartHtml(){return `<details class="ch" ${sel.ch?'open':''} ontoggle="sel.ch=this.open"><summary>Tablica mjera (cm)</summary>${cur.charts.map(c=>`${c.title?`<div class="mtt">${c.title}</div>`:''}<table class="mt"><tr><th>Veličina</th>${c.sizes.map(s=>`<th>${s}</th>`).join('')}</tr>${c.rows.map(r=>`<tr><td>${r[0]}</td>${r[1].map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</table>`).join('')}</details>`}
 function drawP(){const v=cur.variants[sel.v],sizes=v.sizes||(cur.cat==='zene'?C.sizesWomen:C.sizesMen);
 $('#pd').innerHTML=`<div><div class="main"><img src="${v.images[sel.i]}" alt="${cur.name}"></div><div class="th">${v.images.map((s,i)=>`<img src="${s}" class="${i===sel.i?'on':''}" onclick="sel.i=${i};drawP()">`).join('')}</div></div>
 <div class="info"><div class="lbl" style="margin-top:30px">${cur.sub}</div><h2>${cur.name}</h2>${cur.promo?`<div class="lbl" style="color:var(--gold);margin:10px 0 0">${cur.promo}</div>`:""}<div class="pr">${price(cur)}</div>${cur.launch?`<div class="lbl" style="color:var(--gold);margin:-6px 0 14px">${cur.discount?`Uključeno sniženje -${cur.discount}% i dodatnih -${cur.launch}%`:`Uključeno dodatnih -${cur.launch}%`} povodom otvaranja web shopa</div>`:""}<p style="color:var(--mute)">${cur.desc}</p>
 ${cur.variants.length>1?`<div class="lbl">Boja: ${v.color}</div><div class="opts">${cur.variants.map((x,i)=>`<button class="opt ${i===sel.v?'on':''}" onclick="sel.v=${i};sel.i=0;sel.size=null;drawP()">${x.color}</button>`).join('')}</div>`:''}
 ${v.note?`<div class="lbl" style="color:var(--gold);margin-top:14px">${v.note}</div>`:""}<div class="lbl">Veličina</div><div class="opts">${sizes.map(s=>`<button class="opt ${s===sel.size?'on':''}" onclick="sel.size='${s}';drawP()">${s}</button>`).join('')}</div>
+${cur.charts?chartHtml():''}
 <button class="btn" ${sel.size?'':'disabled'} onclick="addC(1)">${sel.size?'Kupi odmah':'Odaberite veličinu'}</button>
 <button class="btn alt" ${sel.size?'':'disabled'} onclick="addC(0)">Dodaj u korpu</button>
 ${C.whatsapp?`<a class="btn alt" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/${C.whatsapp}?text=${encodeURIComponent(askText())}">Javi se za više info (WhatsApp)</a>`:''}

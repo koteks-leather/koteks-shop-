@@ -143,7 +143,14 @@ window.PRODUCTS=[
      "img/z04-0-2.jpg",
      "img/z04-0-3.jpg"
     ],
-    "sizes": ["38", "40", "42", "44", "46", "48"]
+    "sizes": [
+     "38",
+     "40",
+     "42",
+     "44",
+     "46",
+     "48"
+    ]
    }
   ],
   "price": 319.96,
@@ -167,7 +174,8 @@ window.PRODUCTS=[
     ],
     "sizes": [
      "36",
-     "42"
+     "38",
+     "40"
     ],
     "note": "Posljednji komadi"
    }
@@ -175,7 +183,51 @@ window.PRODUCTS=[
   "price": 299.97,
   "oldPrice": 499.95,
   "discount": 40,
-  "promo": "Ekskluzivno sniženje"
+  "promo": "Ekskluzivno sniženje",
+  "charts": [
+   {
+    "title": "",
+    "sizes": [
+     "36",
+     "38",
+     "40"
+    ],
+    "rows": [
+     [
+      "Dužina rukava",
+      [
+       "63",
+       "63",
+       "64"
+      ]
+     ],
+     [
+      "Obim grudi",
+      [
+       "44",
+       "49",
+       "51"
+      ]
+     ],
+     [
+      "Obim struka",
+      [
+       "38",
+       "43",
+       "46"
+      ]
+     ],
+     [
+      "Obim ramena",
+      [
+       "38",
+       "42",
+       "42"
+      ]
+     ]
+    ]
+   }
+  ]
  },
  {
   "id": "z06",
@@ -246,7 +298,10 @@ window.PRODUCTS=[
      "img/z08-0-2.jpg",
      "img/z08-0-3.jpg"
     ],
-    "sizes": ["38", "46"]
+    "sizes": [
+     "38",
+     "46"
+    ]
    }
   ],
   "price": 249.95
@@ -281,6 +336,7 @@ window.PRODUCTS=[
     ],
     "sizes": [
      "40",
+     "42",
      "44"
     ],
     "note": "Fotografije u ovoj boji uskoro"
@@ -288,14 +344,42 @@ window.PRODUCTS=[
   ],
   "price": 319.96,
   "oldPrice": 399.95,
-  "discount": 20
+  "discount": 20,
+  "charts": [
+   {
+    "title": "",
+    "sizes": [
+     "40",
+     "42",
+     "44"
+    ],
+    "rows": [
+     [
+      "Obim struka",
+      [
+       "38",
+       "40",
+       "42"
+      ]
+     ],
+     [
+      "Dužina suknje",
+      [
+       "80",
+       "81",
+       "83"
+      ]
+     ]
+    ]
+   }
+  ]
  },
  {
   "id": "z10",
   "cat": "zene",
   "name": "JLO komplet",
   "sub": "Model 10",
-  "desc": "Kožni komplet od jakne i suknje. Dostupan u svim veličinama od 38 do 48.",
+  "desc": "Kožni komplet od jakne i suknje. Dostupan u veličinama 38, 40, 44, 46 i 48.",
   "variants": [
    {
     "color": "Standard",
@@ -308,7 +392,6 @@ window.PRODUCTS=[
     "sizes": [
      "38",
      "40",
-     "42",
      "44",
      "46",
      "48"
@@ -317,7 +400,103 @@ window.PRODUCTS=[
   ],
   "price": 439.96,
   "oldPrice": 549.95,
-  "discount": 20
+  "discount": 20,
+  "charts": [
+   {
+    "title": "Sako",
+    "sizes": [
+     "38",
+     "40",
+     "44",
+     "46",
+     "48"
+    ],
+    "rows": [
+     [
+      "Obim struka",
+      [
+       "44",
+       "45",
+       "50",
+       "53",
+       "54"
+      ]
+     ],
+     [
+      "Obim ramena",
+      [
+       "40",
+       "41",
+       "46",
+       "47",
+       "48"
+      ]
+     ],
+     [
+      "Dužina rukava",
+      [
+       "60",
+       "62",
+       "62",
+       "63",
+       "65"
+      ]
+     ],
+     [
+      "Obim grudi",
+      [
+       "48",
+       "49",
+       "54",
+       "57",
+       "58"
+      ]
+     ]
+    ]
+   },
+   {
+    "title": "Suknja",
+    "sizes": [
+     "38",
+     "40",
+     "44",
+     "46",
+     "48"
+    ],
+    "rows": [
+     [
+      "Obim struka",
+      [
+       "38",
+       "40",
+       "44",
+       "46",
+       "48"
+      ]
+     ],
+     [
+      "Dužina suknje",
+      [
+       "63",
+       "63",
+       "63",
+       "63",
+       "64"
+      ]
+     ],
+     [
+      "Obim bokova",
+      [
+       "48",
+       "51",
+       "54",
+       "58",
+       "60"
+      ]
+     ]
+    ]
+   }
+  ]
  },
  {
   "id": "z11",
@@ -360,7 +539,12 @@ window.PRODUCTS=[
      "img/z12-0-0.jpg",
      "img/z12-0-1.jpg"
     ],
-    "sizes": ["38", "40", "42", "44"]
+    "sizes": [
+     "38",
+     "40",
+     "42",
+     "44"
+    ]
    },
    {
     "color": "Tamno zelena",
@@ -368,7 +552,10 @@ window.PRODUCTS=[
      "img/z12-1-0.jpg",
      "img/z12-1-1.jpg"
     ],
-    "sizes": ["38", "40"],
+    "sizes": [
+     "38",
+     "40"
+    ],
     "note": "Posljednji komadi"
    },
    {
@@ -377,7 +564,12 @@ window.PRODUCTS=[
      "img/z12-2-0.jpg",
      "img/z12-2-1.jpg"
     ],
-    "sizes": ["38", "40", "42", "44"]
+    "sizes": [
+     "38",
+     "40",
+     "42",
+     "44"
+    ]
    }
   ],
   "price": 249.95,
@@ -398,7 +590,12 @@ window.PRODUCTS=[
      "img/z13-0-2.jpg",
      "img/z13-0-3.jpg"
     ],
-    "sizes": ["38", "40", "42", "44"]
+    "sizes": [
+     "38",
+     "40",
+     "42",
+     "44"
+    ]
    }
   ],
   "price": 479.96,
@@ -424,14 +621,64 @@ window.PRODUCTS=[
     "sizes": [
      "40",
      "42",
-     "44"
+     "44",
+     "46"
     ],
     "note": "Posljednji komadi"
    }
   ],
   "price": 299.97,
   "oldPrice": 499.95,
-  "discount": 40
+  "discount": 40,
+  "charts": [
+   {
+    "title": "",
+    "sizes": [
+     "40",
+     "42",
+     "44",
+     "46"
+    ],
+    "rows": [
+     [
+      "Dužina rukava",
+      [
+       "55",
+       "55",
+       "55",
+       "–"
+      ]
+     ],
+     [
+      "Obim struka",
+      [
+       "48",
+       "52",
+       "54",
+       "–"
+      ]
+     ],
+     [
+      "Obim ramena",
+      [
+       "55",
+       "57",
+       "57",
+       "–"
+      ]
+     ],
+     [
+      "Obim grudi",
+      [
+       "54",
+       "56",
+       "59",
+       "–"
+      ]
+     ]
+    ]
+   }
+  ]
  },
  {
   "id": "m02",
@@ -448,7 +695,16 @@ window.PRODUCTS=[
      "img/m02-0-2.jpg",
      "img/m02-0-3.jpg"
     ],
-    "sizes": ["46", "48", "50", "52", "54", "56", "58", "60"]
+    "sizes": [
+     "46",
+     "48",
+     "50",
+     "52",
+     "54",
+     "56",
+     "58",
+     "60"
+    ]
    }
   ],
   "price": 212.46,
@@ -470,12 +726,72 @@ window.PRODUCTS=[
      "img/m05-0-2.jpg",
      "img/m05-0-3.jpg"
     ],
-    "sizes": ["50", "52", "54", "56", "58"]
+    "sizes": [
+     "50",
+     "52",
+     "54",
+     "56",
+     "58"
+    ]
    }
   ],
   "price": 303.96,
   "oldPrice": 379.95,
-  "discount": 20
+  "discount": 20,
+  "charts": [
+   {
+    "title": "",
+    "sizes": [
+     "50",
+     "52",
+     "54",
+     "56",
+     "58"
+    ],
+    "rows": [
+     [
+      "Dužina rukava",
+      [
+       "62",
+       "62",
+       "63",
+       "65",
+       "66"
+      ]
+     ],
+     [
+      "Obim struka",
+      [
+       "56",
+       "57",
+       "60",
+       "62",
+       "64"
+      ]
+     ],
+     [
+      "Obim grudi",
+      [
+       "58",
+       "60",
+       "62",
+       "64",
+       "66"
+      ]
+     ],
+     [
+      "Obim ramena",
+      [
+       "50",
+       "52",
+       "52",
+       "52",
+       "53"
+      ]
+     ]
+    ]
+   }
+  ]
  },
  {
   "id": "m07",
@@ -492,7 +808,14 @@ window.PRODUCTS=[
      "img/m07-0-2.jpg",
      "img/m07-0-3.jpg"
     ],
-    "sizes": ["50", "52", "54", "56", "58", "60"]
+    "sizes": [
+     "50",
+     "52",
+     "54",
+     "56",
+     "58",
+     "60"
+    ]
    }
   ],
   "price": 345.95
@@ -511,7 +834,14 @@ window.PRODUCTS=[
      "img/m08-0-1.jpg",
      "img/m08-0-2.jpg"
     ],
-    "sizes": ["50", "52", "54", "56", "58", "60"]
+    "sizes": [
+     "50",
+     "52",
+     "54",
+     "56",
+     "58",
+     "60"
+    ]
    }
   ],
   "price": 374.98,
@@ -539,7 +869,14 @@ window.PRODUCTS=[
      "img/m09-0-7.jpg",
      "img/m09-0-8.jpg"
     ],
-    "sizes": ["50", "52", "54", "56", "58", "60"]
+    "sizes": [
+     "50",
+     "52",
+     "54",
+     "56",
+     "58",
+     "60"
+    ]
    }
   ],
   "price": 259.95
@@ -553,8 +890,16 @@ window.PRODUCTS=[
   "variants": [
    {
     "color": "Bordo",
-    "images": ["img/m10-0-0.jpg"],
-    "sizes": ["50", "52", "54", "56", "58"]
+    "images": [
+     "img/m10-0-0.jpg"
+    ],
+    "sizes": [
+     "50",
+     "52",
+     "54",
+     "56",
+     "58"
+    ]
    }
   ],
   "price": 179.96,
@@ -570,8 +915,16 @@ window.PRODUCTS=[
   "variants": [
    {
     "color": "Siva",
-    "images": ["img/m11-0-0.jpg"],
-    "sizes": ["50", "52", "54", "56", "58"]
+    "images": [
+     "img/m11-0-0.jpg"
+    ],
+    "sizes": [
+     "50",
+     "52",
+     "54",
+     "56",
+     "58"
+    ]
    }
   ],
   "price": 299.95
@@ -585,8 +938,16 @@ window.PRODUCTS=[
   "variants": [
    {
     "color": "Braon",
-    "images": ["img/m12-0-0.jpg"],
-    "sizes": ["50", "52", "54", "56", "58"]
+    "images": [
+     "img/m12-0-0.jpg"
+    ],
+    "sizes": [
+     "50",
+     "52",
+     "54",
+     "56",
+     "58"
+    ]
    }
   ],
   "price": 299.95
@@ -600,8 +961,16 @@ window.PRODUCTS=[
   "variants": [
    {
     "color": "Bež",
-    "images": ["img/z15-0-0.jpg"],
-    "sizes": ["38", "40", "42", "44", "46"]
+    "images": [
+     "img/z15-0-0.jpg"
+    ],
+    "sizes": [
+     "38",
+     "40",
+     "42",
+     "44",
+     "46"
+    ]
    }
   ],
   "price": 269.96,
@@ -617,8 +986,16 @@ window.PRODUCTS=[
   "variants": [
    {
     "color": "Bordo",
-    "images": ["img/z16-0-0.jpg"],
-    "sizes": ["38", "40", "42", "44", "46"]
+    "images": [
+     "img/z16-0-0.jpg"
+    ],
+    "sizes": [
+     "38",
+     "40",
+     "42",
+     "44",
+     "46"
+    ]
    }
   ],
   "price": 269.96,
