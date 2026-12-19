@@ -835,19 +835,54 @@ window.PRODUCTS=[
      "img/m08-0-2.jpg"
     ],
     "sizes": [
-     "50",
-     "52",
-     "54",
      "56",
-     "58",
-     "60"
+     "58"
     ]
    }
   ],
   "price": 374.98,
   "oldPrice": 749.95,
   "discount": 50,
-  "promo": "Ponuda mjeseca"
+  "promo": "Ponuda mjeseca",
+  "charts": [
+   {
+    "title": "",
+    "sizes": [
+     "56",
+     "58"
+    ],
+    "rows": [
+     [
+      "Dužina rukava",
+      [
+       "68",
+       "69"
+      ]
+     ],
+     [
+      "Obim struka",
+      [
+       "52",
+       "53"
+      ]
+     ],
+     [
+      "Obim grudi",
+      [
+       "58",
+       "60"
+      ]
+     ],
+     [
+      "Obim ramena",
+      [
+       "47",
+       "49"
+      ]
+     ]
+    ]
+   }
+  ]
  },
  {
   "id": "m09",
@@ -904,7 +939,8 @@ window.PRODUCTS=[
   ],
   "price": 179.96,
   "oldPrice": 199.95,
-  "discount": 10
+  "discount": 10,
+  "askSize": true
  },
  {
   "id": "m11",
@@ -927,7 +963,8 @@ window.PRODUCTS=[
     ]
    }
   ],
-  "price": 299.95
+  "price": 299.95,
+  "askSize": true
  },
  {
   "id": "m12",
@@ -950,7 +987,8 @@ window.PRODUCTS=[
     ]
    }
   ],
-  "price": 299.95
+  "price": 299.95,
+  "askSize": true
  },
  {
   "id": "z15",
@@ -975,7 +1013,8 @@ window.PRODUCTS=[
   ],
   "price": 269.96,
   "oldPrice": 299.95,
-  "discount": 10
+  "discount": 10,
+  "askSize": true
  },
  {
   "id": "z16",
@@ -1000,6 +1039,7 @@ window.PRODUCTS=[
   ],
   "price": 269.96,
   "oldPrice": 299.95,
-  "discount": 10
+  "discount": 10,
+  "askSize": true
  }
 ];
