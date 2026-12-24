@@ -2,5 +2,5 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/koteksba/shop.koteks.ba/
-    - /bin/cp -R index.html order.php subscribe.php products.js logo.png logo-wide.jpg hero.mp4 poster.jpg img artikal zene muskarci robots.txt sitemap.xml googlef4f91b7e7cb7d947.html $DEPLOYPATH
+    - /bin/cp -R index.html stil.css font slike order.php subscribe.php products.js logo.png logo-wide.jpg hero.mp4 poster.jpg img artikal zene muskarci robots.txt sitemap.xml googlef4f91b7e7cb7d947.html $DEPLOYPATH
     - /bin/bash alat/preusmjeri.sh
