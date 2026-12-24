@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /order.php
+Disallow: /subscribe.php
+
+Sitemap: https://shop.koteks.ba/sitemap.xml

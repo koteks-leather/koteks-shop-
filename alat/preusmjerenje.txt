@@ -1,0 +1,17 @@
+# KOTEKS PREUSMJERENJE POCETAK
+# Stari sajt koteks.ba vodi na shop. Za povratak starog sajta obrisati ovaj dio.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^(www\.)?koteks\.ba$ [NC]
+RewriteCond %{REQUEST_URI} !^/(\.well-known|webmail|cpanel|cgi-sys|autodiscover|Autodiscover)(/|$)
+RewriteRule ^product-category/zene https://shop.koteks.ba/zene/? [R=301,L]
+RewriteCond %{HTTP_HOST} ^(www\.)?koteks\.ba$ [NC]
+RewriteCond %{REQUEST_URI} !^/(\.well-known|webmail|cpanel|cgi-sys|autodiscover|Autodiscover)(/|$)
+RewriteRule ^product-category/muskarci https://shop.koteks.ba/muskarci/? [R=301,L]
+RewriteCond %{HTTP_HOST} ^(www\.)?koteks\.ba$ [NC]
+RewriteRule ^(about|services)/?$ https://koteksmilitary.com/bs? [R=302,L]
+RewriteCond %{HTTP_HOST} ^(www\.)?koteks\.ba$ [NC]
+RewriteCond %{REQUEST_URI} !^/(\.well-known|webmail|cpanel|cgi-sys|autodiscover|Autodiscover)(/|$)
+RewriteRule ^ https://shop.koteks.ba/? [R=301,L]
+</IfModule>
+# KOTEKS PREUSMJERENJE KRAJ
