@@ -9,8 +9,9 @@ window.CONFIG={
   supportPhone:"+387603252424",   // broj za poziv (podrška)
   supportPhoneText:"060 325 2424",
   deliveryDays:"3-4 dana",
-  launchDiscount:10,   // dodatni novogodišnji popust na sve (%); 0 = isključeno
-  saleEnd:"2026-12-31",   // zadnji dan sniženja; poslije njega nestaju natpisi i ukrasi
+  launchDiscount:10,   // dodatni popust za web shop (%), vrijedi samo do kraja sniženja
+  saleEnd:"2027-01-01T00:00:00+01:00",   // u ovom trenutku sniženje završava i cijene se same mijenjaju
+  afterSale:1/3,   // koliki dio redovnog sniženja ostaje poslije (1/3 = sniženje manje za dvije trećine)
   sizesWomen:["XS","S","M","L","XL","XXL"],
   sizesMen:["M","L","XL","XXL","3XL"]
 };
@@ -1038,3 +1039,11 @@ window.PRODUCTS=[
   "askSize": true
  }
 ];
+// Cijena artikla u datom trenutku: r = redovna, s = poslije sniženja, k = konačna, d = sniženje %, w = dodatno za web shop %, uk = ukupno %
+window.cijenaZa=function(p,sad){
+  var C=window.CONFIG,traje=(sad||Date.now())<Date.parse(C.saleEnd),z=function(x){return Math.round((x+1e-9)*100)/100};
+  var reg=p.oldPrice||p.price,d=p.discount||0,s=p.price,w=traje?C.launchDiscount:0;
+  if(!traje&&d){d=d*C.afterSale;s=z(reg*(1-d/100))}
+  var k=w?z(s*(100-w)/100):s;
+  return {traje:traje,r:reg,s:s,k:k,d:Math.round(d),w:w,uk:k<reg?Math.round((1-k/reg)*100):0};
+};
