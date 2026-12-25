@@ -9,6 +9,8 @@ $NOTIFY   = ['emin125464@gmail.com', 'info@koteks.ba']; // ko dobija obavijest o
 $FROM     = 'info@koteks.ba';                          // pošiljalac e-maila (mora biti adresa na koteks.ba)
 $SHOPNAME = 'KOTEKS Leather';
 $WA       = '387603252424';                            // WhatsApp broj (za link "javi kupcu")
+// Torba Una: prodaje se samo uz mantil. Za novu seriju upisati novi broj i novi datum serije.
+$TORBA = ['naziv' => 'Torba Una', 'uz' => 'Klasik mantil dugi', 'zaliha' => 2, 'serija' => '2026-12-25'];
 // =======================
 
 function out($ok, $extra = []) { echo json_encode(array_merge(['ok' => $ok], $extra), JSON_UNESCAPED_UNICODE); exit; }
@@ -17,6 +19,13 @@ function clean($s, $max = 300) {
     $s = preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F]/u', '', $s);
     $s = trim(preg_replace('/\s+/u', ' ', $s));
     return mb_substr($s, 0, $max);
+}
+
+// prodane torbe iz trenutne serije
+function prodano($sadrzaj, $serija) { $j = json_decode((string)$sadrzaj, true); return is_array($j) && ($j['serija'] ?? '') === $serija ? (int)$j['prodano'] : 0; }
+if ($_SERVER['REQUEST_METHOD'] === 'GET' && isset($_GET['zaliha'])) {
+    $tp = dirname($_SERVER['DOCUMENT_ROOT'] ?? __DIR__) . '/shop-orders/torba.json';
+    out(true, ['torba' => max(0, $TORBA['zaliha'] - prodano(is_file($tp) ? @file_get_contents($tp) : '', $TORBA['serija']))]);
 }
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') { http_response_code(405); out(false, ['err' => 'method']); }
@@ -62,6 +71,18 @@ if (count($hist[$key] ?? []) >= 6) { http_response_code(429); out(false, ['err' 
 $hist[$key][] = $now;
 @file_put_contents($rl, json_encode($hist), LOCK_EX);
 
+// torba: samo uz mantil i samo dok je ima (fajl ostaje zaključan dok se narudžba ne spremi)
+$trazi = 0; $mant = 0; $th = null;
+foreach ($items as $it) { if ($it['name'] === $TORBA['naziv']) $trazi += $it['q']; if ($it['name'] === $TORBA['uz']) $mant += $it['q']; }
+if ($trazi) {
+    $th = fopen($dir . '/torba.json', 'c+');
+    if (!$th) { http_response_code(500); out(false, ['err' => 'storage']); }
+    flock($th, LOCK_EX);
+    $prod = prodano(stream_get_contents($th), $TORBA['serija']);
+    $ima = max(0, $TORBA['zaliha'] - $prod);
+    if ($trazi > $ima || $trazi > $mant) { http_response_code(409); out(false, ['err' => 'torba', 'torba' => $ima]); }
+}
+
 // broj narudžbe
 $cf = $dir . '/counter.txt';
 $fh = fopen($cf, 'c+'); flock($fh, LOCK_EX);
@@ -87,6 +108,7 @@ flock($f, LOCK_EX);
 if ($new) { fwrite($f, "\xEF\xBB\xBF"); fputcsv($f, ['Broj', 'Datum', 'Ime i prezime', 'Telefon', 'Drugi telefon', 'Adresa', 'Artikli', 'Za naplatu (KM)', 'Napomena', 'Status']); }
 fputcsv($f, [$order, date('d.m.Y H:i'), $name, $phone, $phone2, $addr, str_replace("\n", ' | ', $summary), $totalOk ? number_format($total, 2, '.', '') : '', $note, 'Nova']);
 flock($f, LOCK_UN); fclose($f);
+if ($th) { ftruncate($th, 0); rewind($th); fwrite($th, json_encode(['serija' => $TORBA['serija'], 'prodano' => $prod + $trazi])); fflush($th); flock($th, LOCK_UN); fclose($th); }
 
 // e-mail vlasniku
 $digits = preg_replace('/\D/', '', $phone);

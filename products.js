@@ -1044,10 +1044,12 @@ window.PRODUCTS=[
   "askSize": true
  }
 ];
+// Torba Una: prodaje se samo uz Klasik mantil dugi. Stvarno stanje vodi order.php, "zaliha" je početni broj.
+window.UNA={id:"una",uz:"z13",name:"Torba Una",color:"Crna",image:"img/una.jpg",price:195.46,oldPrice:229.95,discount:15,zaliha:2};
 // Cijena artikla u datom trenutku: r = redovna, s = poslije sniženja, k = konačna, d = sniženje %, w = dodatno za web shop %, uk = ukupno %
 window.cijenaZa=function(p,sad){
   var C=window.CONFIG,traje=(sad||Date.now())<Date.parse(C.saleEnd),z=function(x){return Math.round((x+1e-9)*100)/100};
-  var reg=p.oldPrice||p.price,d=p.discount||0,s=p.price,w=traje?C.launchDiscount:0;
+  var reg=p.oldPrice||p.price,d=p.discount||0,s=p.price,w=traje&&p.id!=='una'?C.launchDiscount:0;
   if(!traje&&d){d=d*C.afterSale;s=z(reg*(1-d/100))}
   var k=w?z(s*(100-w)/100):s;
   return {traje:traje,r:reg,s:s,k:k,d:Math.round(d),w:w,uk:k<reg?Math.round((1-k/reg)*100):0};
