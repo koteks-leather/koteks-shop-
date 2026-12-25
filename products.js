@@ -26,11 +26,11 @@ window.PRODUCTS=[
    {
     "color": "Braon",
     "images": [
-     "img/z01-0-0.jpg",
-     "img/z01-0-1.jpg",
+     "img/z01-0-0k.jpg",
+     "img/z01-0-1k.jpg",
      "img/z01-0-2.jpg",
-     "img/z01-0-3.jpg",
-     "img/z01-0-4.jpg"
+     "img/z01-0-3k.jpg",
+     "img/z01-0-4k.jpg"
     ],
     "sizes": [
      "38",
@@ -43,10 +43,10 @@ window.PRODUCTS=[
    {
     "color": "Crna",
     "images": [
-     "img/z01-1-0.jpg",
-     "img/z01-1-1.jpg",
-     "img/z01-1-2.jpg",
-     "img/z01-1-3.jpg"
+     "img/z01-1-0k.jpg",
+     "img/z01-1-1k.jpg",
+     "img/z01-1-2k.jpg",
+     "img/z01-1-3k.jpg"
     ],
     "sizes": [
      "42"
@@ -68,10 +68,10 @@ window.PRODUCTS=[
    {
     "color": "Sivo krzno",
     "images": [
-     "img/z02-0-0.jpg",
-     "img/z02-0-1.jpg",
-     "img/z02-0-2.jpg",
-     "img/z02-0-3.jpg"
+     "img/z02-0-0k.jpg",
+     "img/z02-0-1k.jpg",
+     "img/z02-0-2k.jpg",
+     "img/z02-0-3k.jpg"
     ],
     "sizes": [
      "38",
@@ -85,10 +85,10 @@ window.PRODUCTS=[
    {
     "color": "Smeđe krzno",
     "images": [
-     "img/z02-1-0.jpg",
-     "img/z02-1-1.jpg",
-     "img/z02-1-2.jpg",
-     "img/z02-1-3.jpg"
+     "img/z02-1-0k.jpg",
+     "img/z02-1-1k.jpg",
+     "img/z02-1-2k.jpg",
+     "img/z02-1-3k.jpg"
     ],
     "sizes": [
      "40",
@@ -113,10 +113,10 @@ window.PRODUCTS=[
    {
     "color": "Crna",
     "images": [
-     "img/z03-0-0.jpg",
-     "img/z03-0-1.jpg",
-     "img/z03-0-2.jpg",
-     "img/z03-0-3.jpg"
+     "img/z03-0-0k.jpg",
+     "img/z03-0-1k.jpg",
+     "img/z03-0-2k.jpg",
+     "img/z03-0-3k.jpg"
     ],
     "sizes": [
      "44",
@@ -140,10 +140,10 @@ window.PRODUCTS=[
    {
     "color": "Crna",
     "images": [
-     "img/z04-0-0.jpg",
-     "img/z04-0-1.jpg",
-     "img/z04-0-2.jpg",
-     "img/z04-0-3.jpg"
+     "img/z04-0-0k.jpg",
+     "img/z04-0-1k.jpg",
+     "img/z04-0-2k.jpg",
+     "img/z04-0-3k.jpg"
     ],
     "sizes": [
      "38",
@@ -169,10 +169,10 @@ window.PRODUCTS=[
    {
     "color": "Crna",
     "images": [
-     "img/z05-0-0.jpg",
-     "img/z05-0-1.jpg",
-     "img/z05-0-2.jpg",
-     "img/z05-0-3.jpg"
+     "img/z05-0-0s.jpg",
+     "img/z05-0-1s.jpg",
+     "img/z05-0-2s.jpg",
+     "img/z05-0-3s.jpg"
     ],
     "sizes": [
      "36",
@@ -295,10 +295,10 @@ window.PRODUCTS=[
    {
     "color": "Konjak",
     "images": [
-     "img/z08-0-0.jpg",
-     "img/z08-0-1.jpg",
-     "img/z08-0-2.jpg",
-     "img/z08-0-3.jpg"
+     "img/z08-0-0k.jpg",
+     "img/z08-0-1k.jpg",
+     "img/z08-0-2k.jpg",
+     "img/z08-0-3k.jpg"
     ],
     "sizes": [
      "38",
@@ -318,9 +318,9 @@ window.PRODUCTS=[
    {
     "color": "Crna",
     "images": [
-     "img/z09-0-0.jpg",
-     "img/z09-0-1.jpg",
-     "img/z09-0-2.jpg"
+     "img/z09-0-0k.jpg",
+     "img/z09-0-1k.jpg",
+     "img/z09-0-2k.jpg"
     ],
     "sizes": [
      "40",
@@ -332,9 +332,9 @@ window.PRODUCTS=[
    {
     "color": "Konjak",
     "images": [
-     "img/z09-0-0.jpg",
-     "img/z09-0-1.jpg",
-     "img/z09-0-2.jpg"
+     "img/z09-0-0k.jpg",
+     "img/z09-0-1k.jpg",
+     "img/z09-0-2k.jpg"
     ],
     "sizes": [
      "40",
@@ -386,10 +386,10 @@ window.PRODUCTS=[
    {
     "color": "Standard",
     "images": [
-     "img/z10-0-0.jpg",
-     "img/z10-0-1.jpg",
-     "img/z10-0-2.jpg",
-     "img/z10-0-3.jpg"
+     "img/z10-0-0k.jpg",
+     "img/z10-0-1k.jpg",
+     "img/z10-0-2k.jpg",
+     "img/z10-0-3k.jpg"
     ],
     "sizes": [
      "38",
@@ -510,10 +510,13 @@ window.PRODUCTS=[
    {
     "color": "Crna",
     "images": [
-     "img/z11-0-0.jpg",
-     "img/z11-0-1.jpg",
-     "img/z11-0-2.jpg",
-     "img/z11-0-3.jpg"
+     "img/z11-n0.jpg",
+     "img/z11-n1.jpg",
+     "img/z11-n2.jpg",
+     "img/z11-n3.jpg",
+     "img/z11-n4.jpg",
+     "img/z11-n5.jpg",
+     "img/z11-n6.jpg"
     ],
     "sizes": [
      "38",
@@ -588,7 +591,7 @@ window.PRODUCTS=[
     "color": "Crna",
     "images": [
      "img/z13-0-0.jpg",
-     "img/z13-0-1.jpg",
+     "img/z13-0-1k.jpg",
      "img/z13-0-2.jpg",
      "img/z13-0-3.jpg"
     ],
@@ -799,10 +802,10 @@ window.PRODUCTS=[
    {
     "color": "Crna",
     "images": [
-     "img/m07-0-0.jpg",
-     "img/m07-0-1.jpg",
-     "img/m07-0-2.jpg",
-     "img/m07-0-3.jpg"
+     "img/m07-0-0k.jpg",
+     "img/m07-0-1k.jpg",
+     "img/m07-0-2k.jpg",
+     "img/m07-0-3k.jpg"
     ],
     "sizes": [
      "50",
@@ -821,14 +824,16 @@ window.PRODUCTS=[
   "cat": "muskarci",
   "name": "Oversize biker jakna",
   "sub": "Model 18 · Muški",
-  "desc": "Muška oversize biker jakna šireg kroja, crna kožna. Dostupna u svim redovnim konfekcijskim veličinama od 50 do 60.",
+  "desc": "Muška oversize biker jakna šireg kroja, crna kožna. Trenutno dostupna u veličinama 56 i 58.",
   "variants": [
    {
     "color": "Crna",
     "images": [
-     "img/m08-0-0.jpg",
-     "img/m08-0-1.jpg",
-     "img/m08-0-2.jpg"
+     "img/m08-n0.jpg",
+     "img/m08-n1.jpg",
+     "img/m08-n2.jpg",
+     "img/m08-n3.jpg",
+     "img/m08-n4.jpg"
     ],
     "sizes": [
      "56",
